@@ -1,0 +1,14 @@
+{
+  "name": "b2b-contact-lead-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fast B2B website contact, email, phone, and social profile extractor.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "crawlee": "^3.12.0"
+  }
+}
