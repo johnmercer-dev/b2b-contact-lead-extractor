@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-contact-lead-extractor",
+  "title": "B2B Website Contact & Email Lead Extractor",
+  "description": "Extract verified business emails, phone numbers, and social links (LinkedIn, X, Facebook, Instagram) from company websites and contact pages.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
