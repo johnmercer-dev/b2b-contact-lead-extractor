@@ -1,0 +1,25 @@
+{
+  "title": "B2B Contact & Email Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Company Website URLs",
+      "type": "array",
+      "description": "List of company homepage URLs to extract contact details from.",
+      "editor": "requestListSources",
+      "prefill": [
+        { "url": "https://apify.com" }
+      ]
+    },
+    "maxPagesPerSite": {
+      "title": "Max Contact Subpages per Domain",
+      "type": "integer",
+      "description": "Maximum number of internal contact/about pages to inspect per domain.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": ["startUrls"]
+}
